@@ -1,25 +1,25 @@
 /*
- * SURUKO — site configuration
+ * SURUKO: site settings
  * Edit only this file for business settings.
- * Airtable token is now secure in Cloudflare Worker — do not add it here.
+ * Never put a password, key or token here. Everything in this file is public.
  */
 window.SURUKO_CONFIG = {
 
-  /* ── Contact ─────────────────────────────────────────────────── */
+  /* Contact */
   contactEmail:        "hello@suruko.in",
-  whatsappNumber:      "919344240701",
   contactPhoneDisplay: "+91 93442 40701",
-  proprietorName:      "Sanjay Kumar Ganeshkumar",
-  serviceArea:         "Chennai, Tamil Nadu",
 
-  /* ── Social ──────────────────────────────────────────────────── */
-  instagramUrl: "https://www.instagram.com/suruko.official/",
-  xUrl:         "https://x.com/withsuruko",
+  /* Where requests and registrations are saved (Cloudflare Worker, then Airtable) */
+  leadEndpoint: "https://suruko-submit.surukosubmissionform.workers.dev",
 
-  /* ── Worker age range ────────────────────────────────────────── */
+  /* Where contact messages are saved. While this is empty, the contact form
+     opens the visitor's email app with the message already written. */
+  contactEndpoint: "",
+
+  /* Worker age range */
   workerAgeMin: 18,
   workerAgeMax: 35,
 
-  /* ── Offline retry ───────────────────────────────────────────── */
+  /* How long an unsent request is kept on the visitor's phone */
   pendingLeadMaxAgeHours: 24
 };
