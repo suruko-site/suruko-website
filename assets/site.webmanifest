@@ -1,13 +1,13 @@
 {
   "name": "Suruko",
   "short_name": "Suruko",
-  "description": "Temporary workers for Chennai businesses — find help or find work instantly.",
+  "description": "A platform that connects businesses that need workers with people who are looking for work.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a1a24",
-  "theme_color": "#08c8e8",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
-    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
